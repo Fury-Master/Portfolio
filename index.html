@@ -7,12 +7,13 @@
     <meta name="keywords" content="Portfolio">
     <meta name="author" content="Oscar Hill">
     <link rel="stylesheet" href="styles/index-layout.css">
+    <script src="index.js" defer></script>
     <style>
         footer p {
             margin-bottom: 8px;
         }
     </style>
-    <title>TechHive | Accessible Digital Learning </title>
+    <title>My Portfolio</title>
 </head>
 <body>
     <header>
@@ -21,10 +22,10 @@
                 <p>PORTFOLIO</p>
             </div>
             <div class="sections">
-                <p>INTRO</p>
-                <p>UPCOMING</p>
-                <p>PAST</p>
-                <p>ELSEWHERE</p>
+                <a href="#intro">INTRO</a>
+                <a href="#work1">UPCOMING</a>
+                <a href="#work1">PAST</a>
+                <a href="#links">ELSEWHERE</a>
             </div>
         </div>
         <hr>
@@ -37,7 +38,7 @@
                 <div class="firstline">
                     <div class="accent-line"></div>
                     <div class="accent-title">
-                        <p>SELECTED WORK</p>
+                        <p id="intro" style="scroll-margin-top: 160px;">SELECTED WORK</p>
                     </div>
                 </div>
                 <!--Title-->
@@ -77,7 +78,7 @@
 
         <div class="images">
             <div class="work">
-                <img id="work1" src="images/work1.png" alt="WorkImage1" width="400" height="400">
+                <img id="work1" style="scroll-margin-top: 55px;" src="images/work1.png" alt="WorkImage1" width="400" height="400">
             </div>
             <div class="work">
                 <img id="work2" src="images/work2.png" alt="WorkImage2" width="400" height="400">
@@ -99,7 +100,7 @@
         <hr>   
         
         <div class="footer">
-            <h2>Links</h2>
+            <h2 id="links">Links</h2>
             <p>Email: </p>
             <p>Github: </p>
             <p>LinkedIn: </p>

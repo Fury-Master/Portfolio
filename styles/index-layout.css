@@ -18,7 +18,8 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(12px) saturate(140%);
 }
 
 header .text {
@@ -45,6 +46,28 @@ header .sections {
     font-size: clamp(0.55rem, 1.4vw, 0.7rem);
     letter-spacing: clamp(1px, 0.2vw, 2px);
     white-space: nowrap;
+}
+
+header hr {
+    border: none;
+    height: 2px;
+    background-color: #171717;
+    /* Replace with your color */
+}
+
+header a {
+    color: #787878;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+header a:hover {
+    color: #00E6FF;
+    text-decoration: none;
+}
+
+.sections.scrolled {
+    color: #F5F5F5;
 }
 
 .firstline {
