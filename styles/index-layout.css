@@ -203,12 +203,19 @@ header a.active {
     filter: brightness(1);
 }
 
+.work:nth-child(1) {--border-color: rgba(191,58,31,0.5);}
+.work:nth-child(2) {--border-color: rgba(6, 53, 0, 0.5);}
+.work:nth-child(3) {--border-color: rgba(0, 125, 209, 0.5);}
+.work:nth-child(4) {--border-color: rgba(47, 2, 245, 0.5);}
+.work:nth-child(5) {--border-color: rgba(248, 47, 12, 0.5);}
+.work:nth-child(6) {--border-color: rgba(72, 1, 78, 0.5);}
+
 .work::after {
     content: "";
     position: absolute;
     inset: 0;
     background-color: rgba(214,214,214,0.1);
-    border: 2px solid rgba(191,58,31,0.5);
+    border: 2px solid var(--border-color, rgba(0,0,0,0.5));
     opacity: 0;
     transition: opacity 0.3s;
     pointer-events: none;
