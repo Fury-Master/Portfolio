@@ -66,7 +66,7 @@ header a:hover {
     text-decoration: none;
 }
 
-.sections.scrolled {
+.header a.active {
     color: #F5F5F5;
 }
 
@@ -216,4 +216,8 @@ header a:hover {
 
 .work:hover::after {
     opacity: 1;
+}
+
+.footer {
+    padding-top: 200px;
 }
